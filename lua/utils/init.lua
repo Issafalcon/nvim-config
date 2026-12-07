@@ -1,4 +1,6 @@
 require("utils.functions")
+-- Must run before lua/plugins, which it hooks into
+require("utils.packs")
 require("utils.git")
 require("utils.tables")
 require("utils.ui")

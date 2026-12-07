@@ -371,6 +371,10 @@
       "rev": "e947437ab03c2e20d7eb4e27d1a5f043a9ab1d72",
       "src": "https://github.com/mplusp/pack-manager.nvim"
     },
+    "pack-ui.nvim": {
+      "rev": "ba1684984424856a3df8dd62078915f2620b99da",
+      "src": "https://github.com/jtprogru/pack-ui.nvim"
+    },
     "persistence.nvim": {
       "rev": "b20b2a7887bd39c1a356980b45e03250f3dce49c",
       "src": "https://github.com/folke/persistence.nvim"
@@ -416,7 +420,7 @@
       "src": "https://github.com/MeanderingProgrammer/render-markdown.nvim"
     },
     "roslyn.nvim": {
-      "rev": "b62d1a588765f0aa1b46ed260252c9e456408835",
+      "rev": "13103877cd3adcc395e80740fa5de104457eb22b",
       "src": "https://github.com/seblyng/roslyn.nvim"
     },
     "schemastore.nvim": {
